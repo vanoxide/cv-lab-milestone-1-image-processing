@@ -1,6 +1,6 @@
 # Milestone 1 · Image Processing Foundations (Labs 1–4)
 
-[← all labs](../README.md)
+[← full portfolio](https://github.com/vanoxide/document-scanner)
 
 Images as arrays, filtering, the frequency domain, edges and the Hough transform: the toolkit every later
 lab builds on. Labs 2 and 4 contain my own implementations next to OpenCV's, to check that they agree.
@@ -19,7 +19,9 @@ lab builds on. Labs 2 and 4 contain my own implementations next to OpenCV's, to 
 The notebooks ran on Google Colab. To re-run locally:
 
 ```bash
-pip install -r ../../requirements.txt jupyter
+git clone https://github.com/vanoxide/cv-lab-milestone-1-image-processing
+cd cv-lab-milestone-1-image-processing
+pip install -r requirements.txt
 jupyter notebook
 ```
 
@@ -34,4 +36,4 @@ are not redistributed here, but the outputs of the original run are saved in the
 - A median filter rejects outliers instead of averaging them, so it removes salt-and-pepper noise where a Gaussian smears it.
 - Low frequencies carry the overall shape and high frequencies the detail, which is exactly what makes a hybrid image work.
 - Canny and Hough parameters trade missed edges against clutter; there is no single setting that works for every road photo.
-  [Project 02](../../02-lane-detector) turns this lab into a full lane detector.
+  [Project 02](https://github.com/vanoxide/cv-lane-detector) turns this lab into a full lane detector.
